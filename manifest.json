@@ -1,14 +1,13 @@
 {
+  "format": 1,
+  "id": "chat-html-exporter",
   "name": "Chat HTML Exporter",
-  "description": "Aggiunge un comando per esportare l'intera chat in formato HTML.",
+  "version": "1.0.0",
+  "description": "Esporta la chat completa in HTML",
   "authors": [
     {
       "name": "Custom",
-      "id": "0"
+      "id": 0
     }
-  ],
-  "main": "index.js",
-  "vendetta": {
-    "icon": "ic_download_24px"
-  }
+  ]
 }
