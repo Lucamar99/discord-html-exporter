@@ -1,0 +1,14 @@
+{
+  "name": "Chat HTML Exporter",
+  "description": "Aggiunge un comando per esportare l'intera chat in formato HTML.",
+  "authors": [
+    {
+      "name": "Custom",
+      "id": "0"
+    }
+  ],
+  "main": "index.js",
+  "vendetta": {
+    "icon": "ic_download_24px"
+  }
+}
